@@ -10,5 +10,8 @@ else:
     price = 0
 
 total = price * qty
+bill = total - (total * 0.05)
+
 print("Name:", name)
-print("Total Bill:", total)
+print("Total:", total)
+print("Final Bill:", bill)
